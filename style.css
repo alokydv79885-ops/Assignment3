@@ -1,0 +1,249 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+#box1 {
+    background: #29638C;
+    background: linear-gradient(177deg, rgba(41, 99, 140, 1) 0%, rgba(53, 116, 161, 1) 35%, rgba(81, 144, 189, 1) 77%);
+    width: 100vw;
+    height: 40vh;
+    margin-top: 10px;
+
+    #box2 {
+        display: flex;
+
+        ul {
+            margin-left: 10px;
+            display: flex;
+
+            li {
+                list-style: none;
+
+                a {
+                    margin: 1vw;
+                    color: white;
+                    text-decoration: none;
+                    font-size: 1vh;
+                }
+            }
+        }
+
+        h1 {
+            justify-content: center;
+            margin-left: 15vw;
+            color: white;
+            font-size: 2vh;
+            margin-top: 10px;
+        }
+    }
+
+    #box3 {
+        display: flex;
+
+        #box4 {
+            width: 50vw;
+            height: 30vh;
+            padding-left: 10vw;
+            padding-top: 5vh;
+
+            p {
+                color: white;
+                font-size: 1vh;
+            }
+
+            span {
+                font-size: 3vh;
+                font-family:Arial Rounded MT Bold;
+                color: white;
+
+
+            }
+        }
+
+        button {
+            background-color: white;
+            border-style: none;
+            width: 100px;
+            height: 30px;
+        }
+        #box5{
+            .pas{
+                height:36vh;
+            }
+        }
+    }
+}
+
+#box6 {
+    width: 100vw;
+    padding-top: 10px;
+    font-size: 3vh;
+    font-family: Arial, Helvetica, sans-serif;
+   padding-left: 35vw;
+
+    
+            }
+        
+
+#box7 {
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px;
+
+    #box8 {
+        .pic {
+            width: 20vw;
+            height: 20vw;
+        }
+
+        width:20.5vw;
+        height:20vw;
+        background-color: rgba(0, 0, 0, 0.103);
+
+    }
+
+    #box9 {
+        width: 20.5vw;
+        height: 15vw;
+        justify-self: center;
+        font-size: 6px;
+        padding-top: 10px;
+    }
+}
+#box11{
+display: flex;
+flex-wrap: wrap;
+gap :2px;
+width:100vw;
+height: 40vh;
+padding : 20px;
+#box12{
+         background-color: rgba(0, 0, 0, 0.103);
+
+    display: flex;
+    width:40vw;
+    height:30vh;
+    span{
+            white-space: nowrap;
+        }
+    #box17{  padding-left: 5px;
+     padding-top: 5px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 2vh;
+        width :20vw;
+       
+      
+        button{
+            background-color: white;
+            width:12vw;
+            height:3vh;
+            border-style: none;
+            font-size: 10px;
+      
+        }
+      
+     
+    }
+       .pics{
+            width:20vw;
+            height:30vh;
+        }
+}
+#box13{
+    width:49vw;
+    height:30vh;
+    display: flex;
+    flex-wrap: wrap;
+    gap:2px;
+      span{
+            white-space: nowrap;
+        }
+      #box14{
+        display:flex;
+ background-color: rgba(0, 0, 0, 0.103);
+padding-left: 5px;
+     padding-top: 5px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 2vh;
+      
+      
+    
+   
+    width: 200px;
+        button{
+            background-color: white;
+            width:12vw;
+            height:3vh;
+            border-style: none;
+            font-size: 10px;
+      
+        }
+      
+        button{
+            background-color: white;
+            width:12vw;
+            height:3vh;
+            border-style: none;
+            font-size: 10px;
+      
+        }
+      
+    width:48vw;
+    height:15vh;
+    .picc{
+        width:22vw;
+        height:14vh;
+    }
+}
+#box15{ background-color: rgba(0, 0, 0, 0.103);
+padding-left: 5px;
+     padding-top: 5px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 2vh;
+    width:24vw;
+    height:15vh;
+    button{ background-color: white;
+            width:11vw;
+            height:2vh;
+            border-style: none;
+            font-size: 10px;
+
+    }
+    .ppp{
+
+        width:20vw;
+        height:9vh;
+
+    }
+}
+#box16{ background-color: rgba(6, 43, 85, 0.568);
+padding: 5vw;
+ width:24vw;
+    height:15vh;
+    color: white;
+    font-size: 1vh;
+    white-space: nowrap;
+    span{
+        font-size: 5vh;
+       
+    }
+    button{
+        background-color: white;
+            width:10vw;
+            height:2vh;
+            border-style: none;
+            font-size: 6px;
+            justify-self: center;
+            justify-content: center;
+    }
+}
+}
+  
+
+}
+
